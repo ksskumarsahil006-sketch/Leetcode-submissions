@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 ## Number Theory
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting Sort
