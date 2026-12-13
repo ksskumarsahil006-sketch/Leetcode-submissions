@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/0940-distinct-subsequences-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/ksskumarsahil006-sketch/Leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 ## Number Theory
 |  |
